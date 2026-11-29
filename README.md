@@ -1,12 +1,21 @@
 # Method Postman Collections
 
+> [!WARNING]
+> **Legacy Collection (2023) — Import the Current OpenAPI 3.1 Spec Instead**
+>
+> This Postman collection is no longer actively updated. For the current Method API (`2026-03-30`), import the official OpenAPI 3.1 specification directly into Postman:
+>
+> - **OpenAPI Spec (direct import URL):** https://docs.methodfi.com/openapi.json
+> - **OpenAPI Repository:** https://github.com/MethodFi/openapi
+> - **API Documentation:** https://docs.methodfi.com
+
 Welcome to the Postman Collections Quickstart Guide! If you're looking for a quick and easy way to get started with the Method API with no additional code, this is the place for you.
 
 ## Getting started
 
-Follow these steps to quickly get started with the [Method API](https://docs.methodfi.com/api):
+Follow these steps to quickly get started with the [Method API](https://docs.methodfi.com):
 
-1. The Method API uses API keys to authenticate requests. The API key serves as an identifier for your team. Start by creating your account in the [Method Dashboard](https://dashboard.methodfi.com/loginhttps://dashboard.methodfi.com/login), or email us at [team@methodfi.com](https://docs.methodfi.com/api/authentication#:~:text=email%20us%20at-,team%40methodfi.com.,-We%20cannot%20wait).
+1. The Method API uses API keys to authenticate requests. The API key serves as an identifier for your team. Start by creating your account in the [Method Dashboard](https://dashboard.methodfi.com/login), or email us at [team@methodfi.com](https://docs.methodfi.com/api/authentication#:~:text=email%20us%20at-,team%40methodfi.com.,-We%20cannot%20wait).
 
 2. Click the "Run in Postman" button below.
 
@@ -20,7 +29,7 @@ The Method Postman collection uses [Postman environment variables](https://learn
 
 1. Select the `Method Sandbox` environment in the top right corner
 2. Click the `eye` icon to open the environment settings
-3. Modify `env` variable accordingly. Check [Environments](https://docs.methodfi.com/api/environments) documentation.
+3. Modify `env` variable accordingly. Check [Environments](https://docs.methodfi.com/reference/environments) documentation.
 4. Copy in your team API key into `token`
 5. Set the ids for the requests you want to run 
 6. Save your changes and start making requests!
