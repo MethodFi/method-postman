@@ -1,13 +1,7 @@
 # Method Postman Collections
 
 > [!WARNING]
-> **Legacy Collection (2023) — Import the Current OpenAPI 3.1 Spec Instead**
->
-> This Postman collection is no longer actively updated. For the current Method API (`2026-03-30`), import the official OpenAPI 3.1 specification directly into Postman:
->
-> - **OpenAPI Spec (direct import URL):** https://docs.methodfi.com/openapi.json
-> - **OpenAPI Repository:** https://github.com/MethodFi/openapi
-> - **API Documentation:** https://docs.methodfi.com
+> **Deprecated** — Import our current OpenAPI spec directly into Postman: [`docs.methodfi.com/openapi.json`](https://docs.methodfi.com/openapi.json) ([`MethodFi/openapi`](https://github.com/MethodFi/openapi)).
 
 Welcome to the Postman Collections Quickstart Guide! If you're looking for a quick and easy way to get started with the Method API with no additional code, this is the place for you.
 
